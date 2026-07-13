@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1074 184" role="img" aria-labelledby="title">
+  <title id="title">DIMA TV</title>
+  <rect width="1074" height="184" fill="none"/>
+  <g fill="#e92e91">
+    <rect x="0" y="0" width="56" height="56" rx="4"/>
+    <rect x="0" y="66" width="56" height="118" rx="5"/>
+    <path d="M66 0h28c55 0 91 13 119 39 27 26 40 62 40 105v40H66V66h30c21 0 38 6 51 19s19 30 19 51v10h32v-10c0-26-9-48-27-65C153 53 129 45 99 45H66V0Z"/>
+    <rect x="194" y="0" width="56" height="184" rx="5"/>
+    <path d="M260 64c0-41 25-64 67-64 23 0 41 6 55 19C398 6 418 0 442 0c43 0 68 24 68 65v54h-56V72c0-11-6-17-16-17-9 0-16 7-16 18v111h-56V73c0-11-6-18-16-18-9 0-16 7-16 18v111h-74V64Z"/>
+    <path d="M477 92C477 38 514 0 568 0s92 38 92 92v92h-56v-35h-72v35h-55V92Zm55 0h72c-5-22-18-36-36-36s-31 14-36 36Z"/>
+    <path d="M704 0h184v56h-64v128h-56V56h-64V0Z"/>
+    <path d="M894 0h57l32 92h11l31-92h49l-68 184h-50L894 0Z"/>
+  </g>
+</svg>
